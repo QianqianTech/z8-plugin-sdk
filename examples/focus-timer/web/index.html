@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <title>专注计时</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="z8-plugin://_host/theme.css">
+  <link rel="stylesheet" href="timer.css">
+  <script src="timer.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>专注计时</h1>
+    <label>分钟 <input id="minutes" type="number" value="25" min="1" max="180"></label>
+    <output id="clock" aria-label="剩余时间">25:00</output>
+    <p id="status" role="status"></p>
+    <button id="start" type="button">开始</button>
+    <button id="reset" type="button">重置</button>
+  </main>
+</body>
+</html>

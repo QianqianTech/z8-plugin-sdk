@@ -1,0 +1,5 @@
+body { margin: 0; }
+main { max-width: 32rem; margin: 4rem auto; padding: 0 1.5rem; }
+h1 { font-size: 1.4rem; }
+input, button { font: inherit; padding: 0.5em 0.8em; }
+output { display: block; font: 3.5rem/2 ui-monospace, monospace; }
